@@ -1,0 +1,23 @@
+# 内核模块编译产物
+*.o
+*.ko
+*.cmd
+*.mod
+*.mod.c
+*.order
+*.symvers
+*.mod
+*.d
+.tmp_versions/
+.cache.mk
+
+# Python
+*.pyc
+__pycache__/
+
+# 编辑器/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
